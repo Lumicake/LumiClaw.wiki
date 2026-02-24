@@ -39,5 +39,7 @@ Lumi includes these major operational surfaces:
 ## Screenshot Placeholder
 
 ![SP-HOME-01 Overview](images/SP-HOME-01-overview-dashboard.png)
+<img width="1392" height="764" alt="Screenshot 2026-02-24 at 7 18 34 PM" src="https://github.com/user-attachments/assets/3fc599ad-8997-4c84-829e-a44df8026a4c" />
+
 
 `SP-HOME-01`: Main window overview showing sidebar, content list, detail panel, and top toolbar.
